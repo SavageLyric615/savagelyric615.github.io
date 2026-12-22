@@ -215,7 +215,7 @@ footer a:hover {
     }
 }
 
-@media(max-width: 810px) {
+@media(max-width: 640px) {
     nav li {
         display: none;
     }
